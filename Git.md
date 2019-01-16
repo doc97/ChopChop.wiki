@@ -58,10 +58,6 @@ passphrase, type a secure password.
 **Note:** Do not forget this password as you will have to create a new SSH key
 if you do.
 
-```bash
-git clone 
-```
-
 ### 2.2 Adding your SSH key to the ssh-agent
 To avoid having to re-enter the SSH key password every time, we're going to
 add the SSH key to a program called `ssh-agent`.
