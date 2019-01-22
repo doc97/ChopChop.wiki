@@ -1,1 +1,1 @@
-Welcome to the ChopChopChop wiki!
+Welcome to the ChopChop wiki!
