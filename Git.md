@@ -90,7 +90,7 @@ git clone git@github.com:<username>/<repository>.git
 
 So for example to clone our repository:
 ```bash
-git clone git@github.com:doc97/ChopChopChop.git
+git clone git@github.com:doc97/ChopChop.git
 ```
 
 Easy! Now all you need to do is to change directory into the repository.
